@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Extrude",
-      "x": 0.43902439024390244,
-      "y": 0.5617283950617284,
+      "x": 0.439,
+      "y": 0.5617,
       "uniqueID": "id-12",
       "ioValues": [
         {
@@ -24,7 +24,7 @@
     },
     {
       "atomType": "Circle",
-      "x": 0.2645502645502646,
+      "x": 0.2646,
       "y": 0.35,
       "uniqueID": "id-16",
       "ioValues": [
@@ -36,8 +36,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.35912698412698413,
-      "y": 0.35833333333333334,
+      "x": 0.3591,
+      "y": 0.3583,
       "uniqueID": "id-19",
       "ioValues": [
         {
@@ -64,8 +64,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.5205026455026455,
-      "y": 0.3194444444444444,
+      "x": 0.5205,
+      "y": 0.3194,
       "uniqueID": "id-23",
       "ioValues": [
         {
@@ -80,8 +80,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.6468253968253969,
-      "y": 0.7305555555555556,
+      "x": 0.6468,
+      "y": 0.7306,
       "uniqueID": "id-27",
       "ioValues": [
         {
@@ -98,6 +98,10 @@
           "ioValue": 96
         },
         {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
           "name": "Part Name",
           "ioValue": "13mm_nut_cover_",
           "currentEquation": "13mm_nut_cover_"
@@ -110,17 +114,18 @@
     },
     {
       "atomType": "RegularPolygon",
-      "x": 0.2253658536585366,
-      "y": 0.7685185185185185,
+      "x": 0.2254,
+      "y": 0.7685,
       "uniqueID": "id-8",
       "ioValues": [
         {
           "name": "number of sides",
-          "ioValue": 7
+          "ioValue": 6,
+          "currentEquation": "6"
         },
         {
           "name": "diameter",
-          "ioValue": 15
+          "ioValue": 13
         }
       ]
     }
